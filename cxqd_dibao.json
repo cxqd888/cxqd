@@ -1,13 +1,13 @@
 {
-    "versionCode": 543,
-    "versionName": "v5.4.3",
-    "update_time": "2026-12-08",
+    "versionCode": 545,
+    "versionName": "v5.4.5",
+    "update_time": "2026-12-10",
     "changelog": [
-        "【控车】增加遥控驾驶",
+        "优化智能上下电逻辑",
         "其他的一些优化调整",
         ""
     ],
     "download_url": "https://pan.quark.cn/s/dc5448bff81d",
-    "md5": "715e54418205b064b70f68aab4a89341",
-    "is_force": true
+    "md5": "8079f17a1c7289c6dbe56f16d4a3b7ce",
+    "is_force": false
 }
