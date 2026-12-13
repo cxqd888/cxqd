@@ -1,6 +1,6 @@
 {
-    "versionCode": 546,
-    "versionName": "v5.4.6",
+    "versionCode": 547,
+    "versionName": "v5.4.7",
     "update_time": "2026-12-13",
     "changelog": [
         "增加设置-USB熄火供电",
@@ -9,6 +9,6 @@
         ""
     ],
     "download_url": "https://pan.quark.cn/s/dc5448bff81d",
-    "md5": "a8f05974c992b365cb849e05b7ffc4a6",
+    "md5": "705c3ab90cc39d78b9d3906e418398e7",
     "is_force": false
 }
