@@ -1,14 +1,14 @@
 {
-    "versionCode": 547,
-    "versionName": "v5.4.7",
-    "update_time": "2026-12-13",
+    "versionCode": 548,
+    "versionName": "v5.4.8",
+    "update_time": "2026-12-14",
     "changelog": [
-        "增加设置-USB熄火供电",
-        "优化智能上下电逻辑",
+        "增加USB熄火供电低压保护及电量保护设置",
+        "增加压制小迪",
         "其他的一些优化调整",
         ""
     ],
     "download_url": "https://pan.quark.cn/s/dc5448bff81d",
-    "md5": "705c3ab90cc39d78b9d3906e418398e7",
+    "md5": "948bb4c8198ce2880850b9ff16f78e2e",
     "is_force": false
 }
