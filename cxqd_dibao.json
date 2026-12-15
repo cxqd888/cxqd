@@ -1,14 +1,14 @@
 {
-    "versionCode": 548,
-    "versionName": "v5.4.8",
-    "update_time": "2026-12-14",
+    "versionCode": 549,
+    "versionName": "v5.4.9",
+    "update_time": "2026-12-15",
     "changelog": [
-        "增加USB熄火供电低压保护及电量保护设置",
-        "增加压制小迪",
+        "增加悬浮窗-应用悬浮窗",
+        "优化仪表实时预览悬浮窗",
         "其他的一些优化调整",
         ""
     ],
     "download_url": "https://pan.quark.cn/s/dc5448bff81d",
-    "md5": "948bb4c8198ce2880850b9ff16f78e2e",
+    "md5": "8dea06d63020d1a360f83c102c7cc5bd",
     "is_force": false
 }
