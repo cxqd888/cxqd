@@ -1,7 +1,7 @@
 {
-    "versionCode": 549,
-    "versionName": "v5.4.9",
-    "update_time": "2026-12-15",
+    "versionCode": 550,
+    "versionName": "v5.5.0",
+    "update_time": "2026-12-16",
     "changelog": [
         "增加悬浮窗-应用悬浮窗",
         "优化仪表实时预览悬浮窗",
@@ -9,6 +9,6 @@
         ""
     ],
     "download_url": "https://pan.quark.cn/s/dc5448bff81d",
-    "md5": "8dea06d63020d1a360f83c102c7cc5bd",
+    "md5": "abf48e18f89885ae06859b1d475a0f8c",
     "is_force": false
 }
