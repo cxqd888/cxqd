@@ -1,7 +1,7 @@
 {
-    "versionCode": 551,
-    "versionName": "v5.5.1",
-    "update_time": "2026-12-16",
+    "versionCode": 552,
+    "versionName": "v5.5.2",
+    "update_time": "2026-12-17",
     "changelog": [
         "【迪豹指令】增加指令「中控截图」，「仪表截图」，「中控录屏」，「仪表录屏」，「停止中控录屏」，「停止仪表录屏」",
         "录屏的时候要执行对应停止录屏指令才能停止，可以用「/」符号分隔循环指令，每点击执行一次指令将会进行识别「/」符号进行循环切换，",
@@ -11,6 +11,6 @@
         ""
     ],
     "download_url": "https://pan.quark.cn/s/dc5448bff81d",
-    "md5": "4092b439ada024f19ade06837e4ccf1f",
+    "md5": "8a77a7d180c929b8a32ead1efa086c57",
     "is_force": false
 }
