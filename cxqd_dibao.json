@@ -1,7 +1,7 @@
 {
-    "versionCode": 553,
-    "versionName": "v5.5.3",
-    "update_time": "2026-12-17",
+    "versionCode": 554,
+    "versionName": "v5.5.4",
+    "update_time": "2026-12-18",
     "changelog": [
         "【仪表投屏】增加数据投屏，可以投【查看数据】里的数据到仪表",
         "【迪豹指令】增加指令「开启数据投屏」，「关闭数据投屏」",
@@ -10,6 +10,6 @@
         ""
     ],
     "download_url": "https://pan.quark.cn/s/dc5448bff81d",
-    "md5": "a25ca4bbe721f732f20f9098e1e09aad
+    "md5": "aeedaf1e2d6665ce1e31d2e14803f9c8",
     "is_force": true
 }
