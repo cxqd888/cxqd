@@ -1,7 +1,7 @@
 {
-    "versionCode": 557,
-    "versionName": "v5.5.7",
-    "update_time": "2026-12-20",
+    "versionCode": 558,
+    "versionName": "v5.5.8",
+    "update_time": "2026-12-21",
     "changelog": [
         "【音乐悬浮窗】【音乐投屏】增加获取汽水音乐歌词，增加网络歌词开关",
         "",
@@ -12,6 +12,6 @@
         ""
     ],
     "download_url": "https://pan.quark.cn/s/dc5448bff81d",
-    "md5": "51dd7b2380d3112917a82ce361eba826",
+    "md5": "e7c66476a82e63990f1bd5f5ec7496fc",
     "is_force": false
 }
